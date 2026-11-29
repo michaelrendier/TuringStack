@@ -255,7 +255,6 @@ python3 oops.py       # Scans /home/rendier/Games/gamesDir.txt
 python3 udeo_poc.py   # Full Cayley-Dickson tower (8D → 16D → 32D)
                       # SHA-1 IV zero-divisor proof
                       # XOR = T32 addition identity
-                      # RSA private key degeneration (Section 4)
 ```
 
 Key functions in `oops.py`:

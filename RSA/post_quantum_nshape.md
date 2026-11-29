@@ -1,5 +1,8 @@
 # Section 7 (Revised) — Post-Quantum Cryptography: The N-Shape Analysis
 
+> **Scope note (2026-11-29).** This note belongs to the RSA-and-families work of this repository. Its references to "the UDEO paper" and to its sections are to an earlier, wider outline of that paper (the UDEO paper is now the SHA-1 work only). The text below is unchanged.
+
+
 **Date:** 2026-06-17  
 **Supersedes:** Section 7.2 "Why Lattice Problems May Be Outside the UDEO Threat Surface"  
 **Closes:** Section 7.3 "Open Question: Does UDEO Apply to LWE/SIS Problems? Honest: not investigated."  

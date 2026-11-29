@@ -1,3 +1,5 @@
+# **Historical record (2026-06).** This document records what was written and sent during the 2026 disclosure. The file names it cites are those of the repository layout of that date; the repository was reorganised on 2026-11-29 (the moves are listed in `LAYOUT_MAP.md` at the repository root). The text below is unchanged.
+
 # MITRE CVE Update — Draft
 # To: CVE-Request@mitre.org
 # Subject: CVE Request 2052943 for CVE ID Request   [DO NOT CHANGE SUBJECT]

@@ -1,4 +1,7 @@
 # Paper Outline — Full Structure
+
+> **Scope note (2026-11-29).** The UDEO paper is the SHA-1 / T32 work. The sections of this outline on RSA, ECC (secp256k1), modular-form navigation and post-quantum cryptography are retained from an earlier, wider outline; they are not part of the UDEO paper. Nothing below was deleted.
+
 # Navigability of Modular Form Spaces via RedBlue Geometries:
 # Implications for Elliptic Curve Cryptography and Hash Function Security
 

@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
 """
-sha1_zero_divisor_demo.py — the RSA demo's methodology, reframed onto SHA-1.
+sha1_zero_divisor_demo.py — a control-scored test of a zero-divisor mechanism on SHA-1.
 
-RSA_DEMO.py's discipline: given only public information, does a
-zero-divisor/geometric mechanism single out the true hidden value against
-a control population of equally-plausible wrong ones, scored by percentile
-rank, verified on an independent sample, checked for artifact-ness? Every
-RSA method that got this treatment came back at chance except one identity
-unrelated to sedenions (see udeo_crypto/RSA_DEMO.py).
-
-This file applies the SAME discipline to SHA-1 instead of RSA, per Cody's
-direction: "reframe the goal to SHA-1 not RSA."
+The discipline: given only public information, does a zero-divisor/geometric
+mechanism single out the true hidden value against a control population of
+equally-plausible wrong ones, scored by percentile rank, verified on an
+independent sample, checked for artifact-ness? (Provenance, 2026-07-17: this
+test was first written for a different primitive and then reframed onto SHA-1
+at Cody's direction; since the repository was disambiguated on 2026-11-29 the
+original lives in the RSA work and is not referenced from here.)
 
 THE MECHANISM UNDER TEST (already coded in udeo_poc.py, reused unchanged
 here — not reinvented): sha1_message_differential_t32() computes whether
@@ -23,10 +21,9 @@ actually ran: does having a ZD event PREDICT that two message blocks
 truncated-SHA1-collide, at a rate better than a random non-colliding
 pair of blocks also showing one?
 
-TOY SCALE, SAME PHILOSOPHY AS THE RSA DEMO'S TOY KEYS:
+TOY SCALE:
 Full SHA-1 (160-bit output) collisions are computationally out of reach
-here (that's the whole reason SHAttered took 9.2e18 evaluations). Toy RSA
-used small real primes instead of RSA-2048; this uses the REAL, FULL
+here (that's the whole reason SHAttered took 9.2e18 evaluations). This uses the REAL, FULL
 80-round SHA-1 compression function (single block, no shortcuts) but
 truncates its output to a small bit count so genuine collisions are
 findable by brute-force birthday search on a phone in seconds. The
@@ -342,8 +339,8 @@ def run_demo(bits: int = 20, n_collisions: int = 25, n_controls: int = 200, seed
     cd = CayleyDickson(32, 'gf2')
 
     print("=" * 74)
-    print("  SHA-1 ZERO-DIVISOR DEMO — RSA demo's control-scoring methodology,")
-    print("  reframed onto SHA-1 (Cody's direction, 2026-07-17)")
+    print("  SHA-1 ZERO-DIVISOR DEMO — a control-scoring methodology applied to SHA-1")
+    print("  (Cody's direction, 2026-07-17)")
     print("=" * 74)
     print()
     print("  Sanity check: our sha1_compress() vs hashlib.sha1 on a real padded message...")
@@ -351,7 +348,7 @@ def run_demo(bits: int = 20, n_collisions: int = 25, n_controls: int = 200, seed
     print("  MATCH — compression function is exact, not approximated.")
     print()
     print(f"  Truncated digest width: {bits} bits (full SHA-1 is 160 — toy-scale for")
-    print(f"  brute-force tractability, same role as small p,q in the RSA demo's toy keys)")
+    print(f"  brute-force tractability)")
     print()
 
     # ---- Find n_collisions REAL, independently-found collisions ----

@@ -1,5 +1,5 @@
 """
-ainulindale_engine.modules.udeo_crypto.RSA_DEMO
+TuringStack/RSA/RSA_DEMO.py (formerly ainulindale_engine.modules.udeo_crypto.RSA_DEMO)
 ======================================================
 Cody, 2026-09-15: renamed from UDEO_RSA_DEMO.py — this is NOT UDEO. UDEO's
 own method maps iterative/subtractive structure into a higher-order
@@ -65,7 +65,7 @@ Engines:
                                      the FULL known key (p,q,e,d), does the
                                      already-published degeneracy mechanism
                                      (private_key_degeneration_demo, from
-                                     udeo_poc.py) show anything at toy
+                                     rsa_zero_divisor_poc.py, formerly part of udeo_poc.py) show anything at toy
                                      scale? Reference point, not an attack.
     compare_all_methods()           Runs all five attack engines across
                                      every toy key, tabulates true-d rank
@@ -167,8 +167,8 @@ def normalize(v: np.ndarray) -> np.ndarray:
 
 def map_int_to_hypercomplex_placeholder(x: int, dim: int) -> np.ndarray:
     """
-    Simplified Hyperwebster mapping, generalised from udeo_poc.py's
-    map_prime_to_sedenion() to arbitrary CD dimension.
+    Simplified Hyperwebster mapping, generalised from rsa_zero_divisor_poc.py's
+    map_prime_to_sedenion() (formerly in udeo_poc.py) to arbitrary CD dimension.
 
     KNOWN LIMITATION (stated explicitly in rsa_framework.md's Honest Scope
     section, inherited here unchanged): this places weight at (x mod dim)
@@ -188,7 +188,7 @@ def map_int_to_hypercomplex(x: int, dim: int) -> np.ndarray:
     above), replacing the placeholder's raw (x mod dim). Primary weight at
     the P1 zero-index residue, secondary weight at the raw Horner-hash
     residue — still a 2-term composite element (matching the shape of the
-    (e_i+e_j) pairs udeo_poc.py's own zero-divisor search uses), but now
+    (e_i+e_j) pairs the zero-divisor search of rsa_zero_divisor_poc.py's CayleyDickson class uses), but now
     both terms are derived from the validated prime/Riemann-zero hash
     instead of arithmetic on x directly.
     """
@@ -320,7 +320,7 @@ def percentile_rank(true_value: float, control_values: List[float]) -> float:
 
 def rsa_control_baseline() -> Dict[str, Any]:
     """
-    Reproduces udeo_poc.py's private_key_degeneration_demo() mechanism —
+    Reproduces rsa_zero_divisor_poc.py's private_key_degeneration_demo() mechanism —
     given the FULL known key (p,q,e,d), check sedenion degeneracy. This is
     NOT an attack (it requires d as input). It is the reference point the
     three attack engines below are compared against: if an attack engine
@@ -346,7 +346,7 @@ def rsa_control_baseline() -> Dict[str, Any]:
         'claim': 'Reference baseline only (requires full known key) — not an attack.',
         'rows': rows,
         'confidence': 'ESTABLISHED',
-        'note': 'This reproduces the already-published udeo_poc.py mechanism at toy scale. '
+        'note': 'This reproduces the already-published rsa_zero_divisor_poc.py (formerly udeo_poc.py) mechanism at toy scale. '
                 'It is the floor every attack engine below must clear using (n,e) alone.',
     }
 

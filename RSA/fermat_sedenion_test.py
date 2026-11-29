@@ -86,13 +86,13 @@ def build_s16_zd_pairs():
     """
     Compute all composite ZD pairs (a, b) in S16 of the form
     a = e_i + e_j,  b = e_k + s*e_l  (s = ±1)  with a·b = 0.
-    Uses the CayleyDickson class from udeo_poc if available,
+    Uses the CayleyDickson class from rsa_zero_divisor_poc if available,
     otherwise uses a known-pair seed list.
     """
     try:
         import sys, os
         sys.path.insert(0, os.path.dirname(__file__))
-        from udeo_poc import CayleyDickson
+        from rsa_zero_divisor_poc import CayleyDickson
         s16 = CayleyDickson(16, 'real')
         pairs = []
         for i in range(1, 16):

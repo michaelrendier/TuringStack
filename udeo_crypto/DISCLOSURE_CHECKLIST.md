@@ -1,5 +1,8 @@
 # UDEO Coordinated Public Disclosure — Every Step
 
+> **Historical record (2026-06).** This document records what was written and sent during the 2026 disclosure. The file names it cites are those of the repository layout of that date; the repository was reorganised on 2026-11-29 (the moves are listed in `LAYOUT_MAP.md` at the repository root). The text below is unchanged.
+
+
 **Author:** Cody Michael Allison  
 **CVE Status:** Pending MITRE assignment (RESERVED)  
 **Embargo duration:** 180 days from Day 0  

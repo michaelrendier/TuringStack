@@ -109,7 +109,7 @@ established, universal fact.
 
 It was not universal. Testing the complete known population of 336
 composite zero-divisor pairs (via `CayleyDickson.find_composite_zero_divisors()`
-in `udeo_poc.py`) revealed the 5-pair sample was a biased minority class.
+in `rsa_zero_divisor_poc.py`, whose class was part of the former `udeo_poc.py`) revealed the 5-pair sample was a biased minority class.
 **The corrected, complete result: exactly two structural classes, split
 precisely 3:1** —
 

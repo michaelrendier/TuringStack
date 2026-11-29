@@ -1,4 +1,7 @@
 # secp256k1 Zero-Divisor Locus — Computed Results
+
+> **Scope note (2026-11-29).** This note belongs to the RSA-and-families work of this repository. Its references to "the UDEO paper" and to its sections are to an earlier, wider outline of that paper (the UDEO paper is now the SHA-1 work only). The text below is unchanged.
+
 ## For Section 6 of the UDEO White Hat Paper
 
 **Date:** 2026-06-03  

@@ -1,7 +1,7 @@
 """
 Post-Quantum Cryptography — N-Shape Analysis Engine
 
-Addresses Section 7.3 of the UDEO paper:
+Addresses Section 7.3 of an earlier, wider outline of the UDEO paper (outside that paper's SHA-1 scope since 2026-11-29; this engine belongs to the RSA-and-families work):
 "Open Question: Does UDEO Apply to LWE/SIS Problems? Honest: not investigated."
 
 STATUS AFTER FERMAT-MONSTER THEOREM (FourthAgePapers/FermatMonster v0.300):

@@ -12,9 +12,9 @@ only asserted. This page documents that test and its result.
 **Code:** `sha1_zero_divisor_demo.py` (verified `sha1_compress()`, exact
 against hashlib), `udeo_poc.py`'s `word_to_t32`/`CayleyDickson`, and the
 inline scripts run this session (see git log 2026-07-17 for the exact
-commands — reproducible from `shattered_data/`).
+commands — reproducible from `udeo_crypto/shattered_data/`).
 
-**Data:** `shattered_data/shattered-1.pdf`, `shattered_data/shattered-2.pdf`
+**Data:** `udeo_crypto/shattered_data/shattered-1.pdf`, `udeo_crypto/shattered_data/shattered-2.pdf`
 — downloaded directly from `https://shattered.io/static/`, the original
 disclosure site (already cited in `paper.tex`'s bibliography). Verified:
 both files are 422,435 bytes, both hash to
@@ -54,7 +54,7 @@ exact ZD events either way). Honest structural reason, not a bug: exact
 ZD pairs are a sparse 336-pair locus; a dense, full-Hamming-weight
 differential essentially never lands on it, real collision or not. This
 test was never well-positioned to see what turned out to be the real
-phenomenon (§3) — same shape of miss as `RSA_DEMO.py`'s Method 1.
+phenomenon (§3).
 
 ## 3. The real result: the expanded message schedule collapses to exact zero
 
