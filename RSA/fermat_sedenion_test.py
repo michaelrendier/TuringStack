@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # NOTE (2026-11-30, ACA-019): the verdict this script prints ("SIGNAL DETECTED ... ratio = inf") rests on 1 hit of 97 against 0 under five maps, with no look-elsewhere count. Re-measured with a control
-# and ten tests in ValaQuenta/modules/nightmare_group (fermat_sedenion_locality): random rate 0.17 %, tail 0.15, times 10 tests 1.0: no signal. The text below is kept as written.
-# NOTE (2026-11-26): this file is the origin of the Hyperwebster / T32 code. The maintained, tested copy is ValaQuenta/modules/t32_nilpotency
+# and ten tests in ValaQuenta/engines/number_theory_and_crypto/nightmare_group (fermat_sedenion_locality): random rate 0.17 %, tail 0.15, times 10 tests 1.0: no signal. The text below is kept as written.
+# NOTE (2026-11-26): this file is the origin of the Hyperwebster / T32 code. The maintained, tested copy is ValaQuenta/engines/foundations/t32_nilpotency
 # (hw_address, hw_to_t32, t32_mul, is_nilpotent, trace_laplacian, radical_census); other code should import it rather than copy this.
 # Known: the all-ones word is NOT a global annihilator; Delta(w) = w.1 = 0 iff w*w = 0 (Ainulindale wiki 78 section 5).
 """

@@ -6,7 +6,7 @@
 **Disclosure posture:** White hat. Nothing here breaks, weakens or speeds up the factoring of anything. It states, exactly, the cost of a search that is already known to be exponential, so that the cost can be read off instead of measured. No CVE is sought and no embargo applies.
 **Nature of this document:** a white paper on one exact counting fact — not a research paper, and it keeps no history of superseded results.
 **Tier:** `[ESTABLISHED:CALCULATED]` — elementary number theory; every statement below is checked by code over the stated range.
-**Engine:** `ValaQuenta/modules/addition_matrix/` (v1.0) · **Explorer:** `MultiplicationMatrixExplorer` (`factor_reconstruction.py`, `toolsets/law.py`).
+**Engine:** `ValaQuenta/engines/number_theory_and_crypto/addition_matrix/` (v1.0) · **Explorer:** `MultiplicationMatrixExplorer` (`factor_reconstruction.py`, `toolsets/law.py`).
 
 ---
 
@@ -37,7 +37,7 @@ Branch-and-prune lifting from the low-order bits is published for recovering RSA
 ## Reproduce
 
 ```
-python3 -c "from ValaQuenta.modules.addition_matrix import maths as M; print(M.live_state_counts(14351, 3), [M.solution_count_closed(14351, c+1) for c in range(3)])"
+python3 -c "from ValaQuenta.engines.number_theory_and_crypto.addition_matrix import maths as M; print(M.live_state_counts(14351, 3), [M.solution_count_closed(14351, c+1) for c in range(3)])"
 # [4, 40, 400, 48, 4, 2]  [4, 40, 400]
 python3 MultiplicationMatrixExplorer/toolsets/law.py      # {'closed_form_mismatches': 0, 'pair_at_K0': True}
 ```
